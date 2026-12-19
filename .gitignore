@@ -1,0 +1,24 @@
+# Eclipse workspace and project files
+.metadata/
+.recommenders/
+.classpath
+.project
+.settings/
+RemoteSystemsTempFiles/
+Servers/
+
+# Build output and logs
+target/
+logs/
+*.log
+
+# User uploads (KYC documents, personal data)
+uploads/
+
+# IDE and secrets
+.idea/
+*.iml
+.vscode/
+.env
+application-local.properties
+src/main/resources/application.properties

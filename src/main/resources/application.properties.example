@@ -1,0 +1,33 @@
+spring.application.name=banking-management
+
+# PostgreSQL Database Connection
+spring.datasource.url=jdbc:postgresql://localhost:5432/banking_db
+spring.datasource.username=DB_NAME
+spring.datasource.password=YOUR_DB_PASSWORD
+server.port=8081
+# Hibernate Configuration
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+
+
+# Set root logging level to INFO
+logging.level.root=INFO
+
+# Set your banking package to DEBUG so you can see detailed execution flow
+logging.level.com.banking.bankingmanagement=DEBUG
+
+# Optional: Print logs to a file as well as the console (like file sinks in Serilog)
+logging.file.name=logs/banking-app.log
+
+
+# JWT expiration: 24 hours
+#jwt.expiration=86400000
+
+# Generate with your SecretKeyGenerator (Base64, HS512)
+jwt.secret=YOUR_BASE64_SECRET
+jwt.access-expiration=900000
+jwt.refresh-expiration=604800000
+
+spring.data.redis.host=localhost
+spring.data.redis.port=6379
